@@ -1,1 +1,1 @@
-**qnigma project**
+**qnigma project** This is a work-in-progress, security has not been analyzed.
