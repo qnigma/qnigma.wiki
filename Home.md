@@ -1,4 +1,5 @@
 1. <a href="#what">What is qnigma?</a>
+1. <a href="#status">Project status</a>
 
 <a name="what" />
 
@@ -23,3 +24,9 @@ Hardware-wise, a device that implements qnigma RTL can be as simple as a single 
 - CCTV Cameras
 
 One can argue that the same problems may be addressed by simply using similar, but software-based devices. That is true, however, FPGA implementations offer much better performance-to-power ratio and latency. Relying on third-party software and toolchains for compilation of the mentioned software can introduce additional uncertainties regarding backdoors or vulnerabilities. A dedicated hardware solution can offer more control and transparency over the secure communication process.
+
+<a name="status" />
+
+## Project status
+
+Currently, networking core has been tested in hardware over the Internet and seems to perform reliably. Encryption primitives are designed and simulated, but have limited tests in hardware.
